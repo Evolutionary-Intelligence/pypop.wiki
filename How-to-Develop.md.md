@@ -17,3 +17,11 @@ The [```Optimizer```](https://github.com/Evolutionary-Intelligence/pypop/blob/ma
 * Use ```def _evaluate_fitness(self, x):``` to evaluate each individual's fitness, which also includes the update of best-so-far solution and fitness.
 
 * Use ```def _check_terminations(self):``` to check all possible termination conditions in ```def optimize(self, fitness_function=None):``` (and if necessary ```def iterate(self):```).
+
+## How to Control Repeatability of Randomized Optimizers
+
+According to the latest guideline of ```numpy```, we **strictly** employ [Generator](https://numpy.org/doc/stable/reference/random/generator.html) to ensure the **repeatability** of numerical experiments on randomized optimizers.
+
+* For flexibility, we provide two options, ```self.rng_initialization``` (based on ```self.seed_initialization```) and ```self.rng_optimization``` (based on ```self.seed_optimization```), to control the random number generation for two different optimization stages (*initialization* and *optimization*), respectively.
+
+* For simplicity, in practice we can use ```self.rng``` (based on ```self.seed_rng```) to generate both ```self.seed_initialization``` and ```self.seed_optimization``` at one time.
