@@ -6,6 +6,8 @@ From Hennessy, J.L. and Patterson, D.A., 2019.
     Computer architecture: A quantitative approach (Sixth Edition). Elsevier.
 ```
 
+**Here we thank very much all the authors/coders for making their source code openly available**, which makes this libary more easier to develop.
+
 ## Particle Swarm Optimizer (PSO)
 
 The Particle Swarm Optimizer ([PSO](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/pso/pso.py)) class is the base class of all PSO variants, including Particle Swarm Optimizer with Global Topology ([PSOGT](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/pso/psogt.py)), Particle Swarm Optimizer with Ring Topology ([PSORT](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/pso/psort.py)), Comprehensive Learning Particle Swarm Optimizer ([CLPSO](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/pso/clpso.py)).
