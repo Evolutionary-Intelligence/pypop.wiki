@@ -6,7 +6,7 @@ From Hennessy, J.L. and Patterson, D.A., 2019.
     Computer architecture: A quantitative approach (Sixth Edition). Elsevier.
 ```
 
-**Here we thank very much all the authors/coders for making their source code openly available**, which makes this libary more easier to develop.
+**Here we thank very much all the authors/coders for making their source code openly available**, which makes this library more easier to develop.
 
 ## Particle Swarm Optimizer (PSO)
 
