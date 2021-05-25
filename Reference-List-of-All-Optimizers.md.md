@@ -32,3 +32,4 @@ The Random Search ([RS](https://github.com/Evolutionary-Intelligence/pypop/blob/
 
 * https://github.com/pybrain/pybrain/blob/master/pybrain/optimization/hillclimber.py
 * Levine, D., 1997. Commentary—Genetic algorithms: A practitioner's view. INFORMS Journal on Computing, 9(3), pp.256-259.
+* Silva, L., Bellon, O.R.P. and Boyer, K.L., 2005. Precision range image registration using a robust surface interpenetration measure and enhanced genetic algorithms. IEEE Transactions on Pattern Analysis and Machine Intelligence, 27(5), pp.762-776
