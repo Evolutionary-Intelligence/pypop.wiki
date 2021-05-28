@@ -28,6 +28,10 @@ The Random Search ([RS](https://github.com/Evolutionary-Intelligence/pypop/blob/
 
 * Brooks, S.H., 1958. A discussion of random methods for seeking maxima. Operations Research, 6(2), pp.244-251.
 
+### ```PRS```
+
+Zabinsky, Z.B., 2003. Pure random search and pure adaptive search. In Stochastic Adaptive Search for Global Optimization (pp. 25-54). Springer, Boston, MA.
+
 ### ```RHC```
 
 * https://github.com/pybrain/pybrain/blob/master/pybrain/optimization/hillclimber.py
