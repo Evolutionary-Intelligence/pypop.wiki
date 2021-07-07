@@ -6,7 +6,7 @@ From Hennessy, J.L. and Patterson, D.A., 2019.
     Computer architecture: A quantitative approach (Sixth Edition). Elsevier.
 ```
 
-**Here we thank very much all the authors/coders for making their source code openly available**, which makes this library more easier to develop.
+**Here we thank all the authors/coders very much for making their source code openly available**, which makes this library more easier to develop.
 
 ## Particle Swarm Optimizer (PSO)
 
@@ -30,7 +30,8 @@ The Random Search ([RS](https://github.com/Evolutionary-Intelligence/pypop/blob/
 
 ### ```PRS```
 
-Zabinsky, Z.B., 2003. Pure random search and pure adaptive search. In Stochastic Adaptive Search for Global Optimization (pp. 25-54). Springer, Boston, MA.
+* Zabinsky, Z.B., 2003. Pure random search and pure adaptive search. In Stochastic Adaptive Search for Global Optimization (pp. 25-54). Springer, Boston, MA.
+* Towfighi, S., 2020. PyGOURGS-global optimization of n-ary tree representable problems using uniform random global search. Journal of Open Source Software, 5(47), p.2074.
 
 ### ```RHC```
 
