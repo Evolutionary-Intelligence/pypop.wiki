@@ -2,8 +2,7 @@
 
 ```
 “It is both enjoyable and educational to hear the ideas directly from the creators”.
-From Hennessy, J.L. and Patterson, D.A., 2019.
-    Computer architecture: A quantitative approach (Sixth Edition). Elsevier.
+From Hennessy, J.L. and Patterson, D.A., 2019. Computer architecture: A quantitative approach (Sixth Edition). Elsevier.
 ```
 
 **Here we thank all the authors/coders very much for making their source code openly available**, which makes this library more easier to develop.
@@ -27,6 +26,12 @@ The Particle Swarm Optimizer ([PSO](https://github.com/Evolutionary-Intelligence
 The Random Search ([RS](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/rs/rs.py)) class is the base class of all individual-based random search optimizers, including Pure Random Search ([PRS](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/rs/prs.py)), Random Hill Climber ([RHC](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/rs/rhc.py)).
 
 * Brooks, S.H., 1958. A discussion of random methods for seeking maxima. Operations Research, 6(2), pp.244-251.
+
+```
+“While pure random search (the Monte Carlo method), the simplest of all optimization techniques, is universally applicable,
+it is also much too inefficient to be taken seriously.”
+From Preuss, M., 2015. Multimodal optimization by means of evolutionary algorithms. Springer International Publishing.
+```
 
 ### ```PRS```
 
