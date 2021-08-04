@@ -18,6 +18,8 @@
 
 ## Rastrigin
 
+* Lou, Z. and Reinitz, J., 2016. Parallel simulated annealing using an adaptive resampling interval. Parallel Computing, 53, pp.23-31.
+
 * Ferreiro, A.M., García, J.A., López-Salas, J.G. and Vázquez, C., 2013. An efficient implementation of parallel simulated annealing algorithm in GPUs. Journal of Global Optimization, 57(3), pp.863-890.
 
 ## LevyMontalvo
