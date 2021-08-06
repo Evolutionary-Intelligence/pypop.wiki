@@ -24,6 +24,8 @@
 
 * Ferreiro, A.M., García, J.A., López-Salas, J.G. and Vázquez, C., 2013. An efficient implementation of parallel simulated annealing algorithm in GPUs. Journal of Global Optimization, 57(3), pp.863-890.
 
+* Yong, L., Lishan, K. and Evans, D.J., 1995. The annealing evolution algorithm as function optimizer. Parallel Computing, 21(3), pp.389-400.
+
 ## LevyMontalvo
 
 * Ferreiro, A.M., García, J.A., López-Salas, J.G. and Vázquez, C., 2013. An efficient implementation of parallel simulated annealing algorithm in GPUs. Journal of Global Optimization, 57(3), pp.863-890.
