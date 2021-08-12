@@ -10,6 +10,8 @@
 
 * Wang, Z.G., Wong, Y.S. and Rahman, M., 2005. Development of a parallel optimization method based on genetic simulated annealing algorithm. Parallel Computing, 31(8-9), pp.839-857.
 
+* Siarry, P., Berthiau, G., Durdin, F. and Haussy, J., 1997. Enhanced simulated annealing for globally minimizing functions of many-continuous variables. ACM Transactions on Mathematical Software, 23(2), pp.209-228.
+
 * Corana, A., Marchesi, M., Martini, C. and Ridella, S., 1987. Minimizing multimodal functions of continuous variables with the “simulated annealing” algorithm. ACM Transactions on Mathematical Software, 13(3), pp.262-280. 
 
 ## Exponential
