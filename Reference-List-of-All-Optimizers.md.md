@@ -34,6 +34,7 @@ The Simulated Annealing ([SA](https://github.com/Evolutionary-Intelligence/pypop
 * Siarry, P., Berthiau, G., Durdin, F. and Haussy, J., 1997. Enhanced simulated annealing for globally minimizing functions of many-continuous variables. ACM Transactions on Mathematical Software, 23(2), pp.209-228.
 * Hwang, D., Rust, A.G., Ramsey, S., Smith, J.J., Leslie, D.M., Weston, A.D., De Atauri, P., Aitchison, J.D., Hood, L., Siegel, A.F. and Bolouri, H., 2005. A data integration methodology for systems biology. Proceedings of the National Academy of Sciences, 102(48), pp.17296-17301.
 * Kakadiaris, I.A., Passalis, G., Toderici, G., Murtuza, M.N., Lu, Y., Karampatziakis, N. and Theoharis, T., 2007. Three-dimensional face recognition in the presence of facial expressions: An annotated deformable model approach. IEEE Transactions on Pattern Analysis and Machine Intelligence, 29(4), pp.640-649.
+* Passalis, G., Perakis, P., Theoharis, T. and Kakadiaris, I.A., 2011. Using facial symmetry to handle pose variations in real-world 3D face recognition. IEEE Transactions on Pattern Analysis and Machine Intelligence, 33(10), pp.1938-1951.
 
 ## Random (Stochastic) Search (RS)
 
