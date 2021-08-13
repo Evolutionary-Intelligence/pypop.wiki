@@ -5,21 +5,34 @@
 From Hennessy, J.L. and Patterson, D.A., 2019. Computer architecture: A quantitative approach (Sixth Edition). Elsevier.
 ```
 
-**Here we thank all the authors/coders very much for making their source code openly available**, which makes this library more easier to develop.
+**Here we thank all the authors/coders very much for making their source code available**, which make this library much easier to develop and compare.
 
 ## Particle Swarm Optimizer (PSO)
 
 The Particle Swarm Optimizer ([PSO](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/pso/pso.py)) class is the base class of all PSO variants, including Particle Swarm Optimizer with Global Topology ([PSOGT](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/pso/psogt.py)), Particle Swarm Optimizer with Ring Topology ([PSORT](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/pso/psort.py)), Comprehensive Learning Particle Swarm Optimizer ([CLPSO](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/pso/clpso.py)).
 
 * Kennedy, J. and Eberhart, R., 1995, November. Particle swarm optimization. In Proceedings of International Conference on Neural Networks (Vol. 4, pp. 1942-1948). IEEE.
-
 * Shi, Y. and Eberhart, R., 1998, May. A modified particle swarm optimizer. In IEEE World Congress on Computational Intelligence (pp. 69-73). IEEE.
 
 ### ```CLPSO```
 
 * Liang, J.J., Qin, A.K., Suganthan, P.N. and Baskar, S., 2006. Comprehensive learning particle swarm optimizer for global optimization of multimodal functions. IEEE Transactions on Evolutionary Computation, 10(3), pp.281-295.
-
 * https://github.com/P-N-Suganthan/CODES/blob/master/2006-IEEE-TEC-CLPSO.zip (thanks to [Suganthan, P.N.](https://www3.ntu.edu.sg/home/epnsugan/) for making its MATLAB source code open)
+
+## Simulated Annealing (SA)
+
+The Simulated Annealing ([SA](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/sa/sa.py)) class is the base class of all SA variants, including the default SA version from [Corana et al., 1987] ([SA](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/sa/sa.py)) and Enhanced Simulated Annealing from [Siarry et al., 1997] ([ESA](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/sa/esa.py)).
+
+* Kirkpatrick, S., Gelatt, C.D. and Vecchi, M.P., 1983. Optimization by simulated annealing. Science, 220(4598), pp.671-680.
+
+### ```SA```
+
+* Corana, A., Marchesi, M., Martini, C. and Ridella, S., 1987. Minimizing multimodal functions of continuous variables with the “simulated annealing” algorithm. ACM Transactions on Mathematical Software, 13(3), pp.262-280.
+
+### ```ESA```
+
+* Siarry, P., Berthiau, G., Durdin, F. and Haussy, J., 1997. Enhanced simulated annealing for globally minimizing functions of many-continuous variables. ACM Transactions on Mathematical Software, 23(2), pp.209-228.
+* Kakadiaris, I.A., Passalis, G., Toderici, G., Murtuza, M.N., Lu, Y., Karampatziakis, N. and Theoharis, T., 2007. Three-dimensional face recognition in the presence of facial expressions: An annotated deformable model approach. IEEE Transactions on Pattern Analysis and Machine Intelligence, 29(4), pp.640-649.
 
 ## Random (Stochastic) Search (RS)
 
