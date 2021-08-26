@@ -1,4 +1,4 @@
-# Reference List of All Optimizers
+*******
 
 ```
 “It is both enjoyable and educational to hear the ideas directly from the creators”.
@@ -12,6 +12,8 @@ From Hennessy, J.L. and Patterson, D.A., 2019. Computer architecture: A quantita
 ### ```MAES```
 
 * Beyer, H.G. and Sendhoff, B., 2017. Simplify your covariance matrix adaptation evolution strategy. IEEE Transactions on Evolutionary Computation, 21(5), pp.746-759.
+
+* Beyer, H.G., 2020, July. Design principles for matrix adaptation evolution strategies. In Proceedings of Genetic and Evolutionary Computation Conference Companion (pp. 682-700).
 
 ## Particle Swarm Optimizer (PSO)
 
