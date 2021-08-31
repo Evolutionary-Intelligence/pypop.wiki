@@ -67,4 +67,5 @@ From Preuss, M., 2015. Multimodal optimization by means of evolutionary algorith
 * Mühlenbein, H., Schomisch, M. and Born, J., 1991. The parallel genetic algorithm as function optimizer. Parallel Computing, 17(6-7), pp.619-632.
 * Goldberg, D.E., 1994. Genetic and evolutionary algorithms come of age. Communications of the ACM, 37(3), pp.113-120.
 * Levine, D., 1997. Commentary—Genetic algorithms: A practitioner's view. INFORMS Journal on Computing, 9(3), pp.256-259.
-* Silva, L., Bellon, O.R.P. and Boyer, K.L., 2005. Precision range image registration using a robust surface interpenetration measure and enhanced genetic algorithms. IEEE Transactions on Pattern Analysis and Machine Intelligence, 27(5), pp.762-776
+* Silva, L., Bellon, O.R.P. and Boyer, K.L., 2005. Precision range image registration using a robust surface interpenetration measure and enhanced genetic algorithms. IEEE Transactions on Pattern Analysis and Machine Intelligence, 27(5), pp.762-776.
+* Shah, D.S., Powers, J.P., Tilton, L.G., Kriegman, S., Bongard, J. and Kramer-Bottiglio, R., 2021. A soft robot that adapts to environments through shape change. Nature Machine Intelligence, 3(1), pp.51-59.
