@@ -1,5 +1,9 @@
 # How to Develop ```pypop```
 
+## Python Library Dependency
+
+* **NumPy**: Harris, C.R., Millman, K.J., van der Walt, S.J., Gommers, R., Virtanen, P., Cournapeau, D., Wieser, E., Taylor, J., Berg, S., Smith, N.J., Kern, R., et al., 2020. Array programming with NumPy. Nature, 585(7825), pp.357-362.
+
 ## How to Code the ```Optimizer``` Class
 
 The [```Optimizer```](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/core/optimizer.py) class is the **super-class** of all derived optimizers, including individual-based and population-based (aka evolutionary) algorithms. Here we give some **basic design principles** that need to follow when writing a new Optimizer class:
