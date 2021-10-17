@@ -60,6 +60,7 @@ From Preuss, M., 2015. Multimodal optimization by means of evolutionary algorith
 
 * Zabinsky, Z.B., 2003. Pure random search and pure adaptive search. In Stochastic Adaptive Search for Global Optimization (pp. 25-54). Springer, Boston, MA.
 * Towfighi, S., 2020. PyGOURGS-global optimization of n-ary tree representable problems using uniform random global search. Journal of Open Source Software, 5(47), p.2074.
+* Fontaine, M. and Nikolaidis, S., 2021, July. A quality diversity approach to automatically generating human-robot interaction scenarios in shared autonomy. In Proceedings of Robotics: Science and Systems (Vol. 17). **[Baseline]**
 
 ### ```RHC```
 
