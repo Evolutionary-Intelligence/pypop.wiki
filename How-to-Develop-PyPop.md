@@ -16,7 +16,7 @@ The [```Optimizer```](https://github.com/Evolutionary-Intelligence/pypop/blob/ma
 
 * Use ```def iterate(self):``` to control the computing flow of one iteration (generation).
 
-* Use ```def optimize(self, fitness_function=None):``` to control the entire computing flow including ```def initialize(self):``` and ```def iterate(self):``` (in a ```while``` loop).
+* Use ```def optimize(self, fitness_function=None)``` to control the entire computing flow including ```def initialize(self)``` and ```def iterate(self)``` (in a ```while``` loop). Here ```fitness_function``` (aka objective function in the optimization community) will be automatically assigned to ```self.fitness_function``` if not ```None```.
 
 * Use ```def _evaluate_fitness(self, x):``` to evaluate each individual's fitness, which also includes the update of best-so-far solution and fitness.
 
