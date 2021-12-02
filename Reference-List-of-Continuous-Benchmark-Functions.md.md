@@ -1,4 +1,6 @@
-# Reference List of Continuous (Real-Parameter) Benchmark Functions
+******* *** *******
+This is a reference list of continuous (real-parameter) benchmark functions, commonly found in the following papers.
+******* *** *******
 
 ## Sphere
 
