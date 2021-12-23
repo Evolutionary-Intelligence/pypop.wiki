@@ -2,7 +2,8 @@
 
 ```
 “It is both enjoyable and educational to hear the ideas directly from the creators”.
-From Hennessy, J.L. and Patterson, D.A., 2019. Computer architecture: A quantitative approach (Sixth Edition). Elsevier.
+From Hennessy, J.L. and Patterson, D.A., 2019. 
+    Computer architecture: A quantitative approach (Sixth Edition). Elsevier.
 ```
 
 **Here we thank all the authors/coders very much for making their source code available**, which make this library much easier to develop and compare.
@@ -46,20 +47,23 @@ The Simulated Annealing ([SA](https://github.com/Evolutionary-Intelligence/pypop
 
 ## Random (Stochastic) Search (RS)
 
-The Random Search ([RS](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/rs/rs.py)) class is the base class of all individual-based random search optimizers, including Pure Random Search ([PRS](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/rs/prs.py)), Random Hill Climber ([RHC](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/rs/rhc.py)).
+The Random Search ([RS](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/rs/rs.py)) class is the base class of all individual-based stochastic search optimizers, including Pure Random Search ([PRS](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/rs/prs.py)), Random Hill Climber ([RHC](https://github.com/Evolutionary-Intelligence/pypop/blob/main/optimizers/rs/rhc.py)).
 
 * Brooks, S.H., 1958. A discussion of random methods for seeking maxima. Operations Research, 6(2), pp.244-251.
 
 ```
-“While pure random search (the Monte Carlo method), the simplest of all optimization techniques, is universally applicable,
+“While pure random search (the Monte Carlo method), the simplest of all optimization techniques,
+is universally applicable,
 it is also much too inefficient to be taken seriously.”
-From Preuss, M., 2015. Multimodal optimization by means of evolutionary algorithms. Springer International Publishing.
+From Preuss, M., 2015. Multimodal optimization by means of evolutionary algorithms.
+Springer International Publishing.
 ```
 
 ### ```PRS```
 
 * Zabinsky, Z.B., 2003. Pure random search and pure adaptive search. In Stochastic Adaptive Search for Global Optimization (pp. 25-54). Springer, Boston, MA.
-* Gomez, F., Schmidhuber, J. and Miikkulainen, R., 2008. Accelerated neural evolution through cooperatively coevolved synapses. Journal of Machine Learning Research, 9(31), pp.937-965. **[Baseline: aka random weight guessing]**
+* Gomez, F., Schmidhuber, J. and Miikkulainen, R., 2008. Accelerated neural evolution through cooperatively coevolved synapses. Journal of Machine Learning Research, 9(31), pp.937-965. **[Baseline: a.k.a. random weight guessing]**
+* Mouret, J.B. and Clune, J., 2015. Illuminating search spaces by mapping elites. arXiv preprint arXiv:1504.04909. **[Baseline: a.k.a. random sampling]**
 * Towfighi, S., 2020. PyGOURGS-global optimization of n-ary tree representable problems using uniform random global search. Journal of Open Source Software, 5(47), p.2074.
 * Fontaine, M. and Nikolaidis, S., 2021, July. A quality diversity approach to automatically generating human-robot interaction scenarios in shared autonomy. In Proceedings of Robotics: Science and Systems (Vol. 17). **[Baseline: aka standard Monte Carlo simulation]**
 
