@@ -59,8 +59,9 @@ From Preuss, M., 2015. Multimodal optimization by means of evolutionary algorith
 Springer International Publishing.
 ```
 
-### ```PRS```
+### ```PRS``` (Pure Random Search)
 
+* Fogel, D.B., 1997. Chapter A1.1: Introduction. Handbook of Evolutionary Computation. Oxford University Press. **[Baseline: pure random search]**
 * Zabinsky, Z.B., 2003. Pure random search and pure adaptive search. In Stochastic Adaptive Search for Global Optimization (pp. 25-54). Springer, Boston, MA.
 * Gomez, F., Schmidhuber, J. and Miikkulainen, R., 2008. Accelerated neural evolution through cooperatively coevolved synapses. Journal of Machine Learning Research, 9(31), pp.937-965. **[Baseline: a.k.a. random weight guessing]**
 * Mouret, J.B. and Clune, J., 2015. Illuminating search spaces by mapping elites. arXiv preprint arXiv:1504.04909. **[Baseline: a.k.a. random sampling]**
