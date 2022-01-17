@@ -1,5 +1,5 @@
 ******* *** *******
-This is a reference list of continuous (real-parameter) benchmark functions, commonly found in the following papers.
+This is a reference list of continuous (real-parameter) benchmark functions, found at least in the following papers.
 ******* *** *******
 
 ## Sphere
@@ -37,3 +37,11 @@ This is a reference list of continuous (real-parameter) benchmark functions, com
 * Loshchilov, I., Glasmachers, T. and Beyer, H.G., 2019. [Large scale black-box optimization by limited-memory matrix adaptation](https://ieeexplore.ieee.org/abstract/document/8410043). IEEE Transactions on Evolutionary Computation, 23(2), pp.353-358.
 
 * Beyer, H.G. and Sendhoff, B., 2017. [Simplify your covariance matrix adaptation evolution strategy](https://ieeexplore.ieee.org/document/7875115). IEEE Transactions on Evolutionary Computation, 21(5), pp.746-759.
+
+## Ackley
+
+* Auger, A. and Hansen, N., 2005, September. A restart CMA evolution strategy with increasing population size. In IEEE Congress on Evolutionary Computation (Vol. 2, pp. 1769-1776). IEEE. ["the function looks like a needle in the haystack problem."]
+
+## Rastrigin
+
+* Auger, A. and Hansen, N., 2005, September. A restart CMA evolution strategy with increasing population size. In IEEE Congress on Evolutionary Computation (Vol. 2, pp. 1769-1776). IEEE.
