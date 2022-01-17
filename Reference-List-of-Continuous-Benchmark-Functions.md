@@ -38,10 +38,18 @@ This is a reference list of continuous (real-parameter) benchmark functions, fou
 
 * Beyer, H.G. and Sendhoff, B., 2017. [Simplify your covariance matrix adaptation evolution strategy](https://ieeexplore.ieee.org/document/7875115). IEEE Transactions on Evolutionary Computation, 21(5), pp.746-759.
 
+## Griewank
+
+* Hansen, N. and Kern, S., 2004, September. [Evaluating the CMA evolution strategy on multimodal test functions](https://link.springer.com/chapter/10.1007%2F978-3-540-30217-9_29). In International Conference on Parallel Problem Solving from Nature (pp. 282-291). Springer, Berlin, Heidelberg.
+
 ## Ackley
 
 * Auger, A. and Hansen, N., 2005, September. A restart CMA evolution strategy with increasing population size. In IEEE Congress on Evolutionary Computation (Vol. 2, pp. 1769-1776). IEEE. ["the function looks like a needle in the haystack problem."]
 
+* Hansen, N. and Kern, S., 2004, September. [Evaluating the CMA evolution strategy on multimodal test functions](https://link.springer.com/chapter/10.1007%2F978-3-540-30217-9_29). In International Conference on Parallel Problem Solving from Nature (pp. 282-291). Springer, Berlin, Heidelberg.
+
 ## Rastrigin
 
 * Auger, A. and Hansen, N., 2005, September. A restart CMA evolution strategy with increasing population size. In IEEE Congress on Evolutionary Computation (Vol. 2, pp. 1769-1776). IEEE.
+
+* Hansen, N. and Kern, S., 2004, September. [Evaluating the CMA evolution strategy on multimodal test functions](https://link.springer.com/chapter/10.1007%2F978-3-540-30217-9_29). In International Conference on Parallel Problem Solving from Nature (pp. 282-291). Springer, Berlin, Heidelberg.
