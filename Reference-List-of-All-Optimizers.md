@@ -10,7 +10,7 @@ From Hennessy, J.L. and Patterson, D.A., 2019.
 
 ## Evolution Strategy (ES)
 
-* Auger, A. and Hansen, N., 2005, September. [A restart CMA evolution strategy with increasing population size](https://ieeexplore.ieee.org/abstract/document/1554902). In IEEE Congress on Evolutionary Computation (Vol. 2, pp. 1769-1776). IEEE.
+* Auger, A. and Hansen, N., 2005, September. [A restart CMA evolution strategy with increasing population size](https://ieeexplore.ieee.org/abstract/document/1554902). In IEEE Congress on Evolutionary Computation (Vol. 2, pp. 1769-1776). IEEE. (**IPOP-CMA-ES**)
 
 ### ```MAES```
 
