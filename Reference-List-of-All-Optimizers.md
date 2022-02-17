@@ -6,9 +6,11 @@ From Hennessy, J.L. and Patterson, D.A., 2019.
     Computer architecture: A quantitative approach (Sixth Edition). Elsevier.
 ```
 
-**Here we thank all the authors/coders very much for making their source code available**, which make this library much easier to develop and compare.
+**Here we thank all the authors/coders very much for making their source code available**, which make this library much easier to develop and compare. See the following reference for details.
 
 ## Evolution Strategy (ES)
+
+* Auger, A. and Hansen, N., 2005, September. [A restart CMA evolution strategy with increasing population size](https://ieeexplore.ieee.org/abstract/document/1554902). In IEEE Congress on Evolutionary Computation (Vol. 2, pp. 1769-1776). IEEE.
 
 ### ```MAES```
 
