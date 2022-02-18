@@ -60,12 +60,16 @@ This is a reference list of continuous (real-parameter) benchmark functions, fou
 
 ## Ackley
 
-* Auger, A. and Hansen, N., 2005, September. A restart CMA evolution strategy with increasing population size. In IEEE Congress on Evolutionary Computation (Vol. 2, pp. 1769-1776). IEEE. [**"The function looks like a needle in the haystack problem."**]
+* Auger, A. and Hansen, N., 2005, September. [A restart CMA evolution strategy with increasing population size](https://ieeexplore.ieee.org/abstract/document/1554902). In IEEE Congress on Evolutionary Computation (Vol. 2, pp. 1769-1776). IEEE. [**"The function looks like a needle in the haystack problem."**]
 
 * Hansen, N. and Kern, S., 2004, September. [Evaluating the CMA evolution strategy on multimodal test functions](https://link.springer.com/chapter/10.1007%2F978-3-540-30217-9_29). In International Conference on Parallel Problem Solving from Nature (pp. 282-291). Springer, Berlin, Heidelberg.
 
 ## Rastrigin
 
-* Auger, A. and Hansen, N., 2005, September. A restart CMA evolution strategy with increasing population size. In IEEE Congress on Evolutionary Computation (Vol. 2, pp. 1769-1776). IEEE.
+* Auger, A. and Hansen, N., 2005, September. [A restart CMA evolution strategy with increasing population size](https://ieeexplore.ieee.org/abstract/document/1554902). In IEEE Congress on Evolutionary Computation (Vol. 2, pp. 1769-1776). IEEE.
+
+* Hansen, N. and Kern, S., 2004, September. [Evaluating the CMA evolution strategy on multimodal test functions](https://link.springer.com/chapter/10.1007%2F978-3-540-30217-9_29). In International Conference on Parallel Problem Solving from Nature (pp. 282-291). Springer, Berlin, Heidelberg.
+
+## Bohachevsky
 
 * Hansen, N. and Kern, S., 2004, September. [Evaluating the CMA evolution strategy on multimodal test functions](https://link.springer.com/chapter/10.1007%2F978-3-540-30217-9_29). In International Conference on Parallel Problem Solving from Nature (pp. 282-291). Springer, Berlin, Heidelberg.
