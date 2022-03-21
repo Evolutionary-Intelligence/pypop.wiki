@@ -10,6 +10,8 @@ This is a reference list of continuous (real-parameter) benchmark functions, fou
 
 * Müller, S.D., Hansen, N. and Koumoutsakos, P., 2002, September. [Increasing the serial and the parallel performance of the CMA-evolution strategy with large populations](https://link.springer.com/chapter/10.1007/3-540-45712-7_41). In International Conference on Parallel Problem Solving from Nature (pp. 422-431). Springer, Berlin, Heidelberg.
 
+* Rudolph, G., 1990, October. [Global optimization by means of distributed evolution strategies](https://link.springer.com/chapter/10.1007/BFb0029754). In International Conference on Parallel Problem Solving from Nature (pp. 209-213). Springer, Berlin, Heidelberg.
+
 ## Cigar
 
 * Loshchilov, I., Glasmachers, T. and Beyer, H.G., 2019. [Large scale black-box optimization by limited-memory matrix adaptation](https://ieeexplore.ieee.org/abstract/document/8410043). IEEE Transactions on Evolutionary Computation, 23(2), pp.353-358.
