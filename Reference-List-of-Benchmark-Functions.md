@@ -78,6 +78,8 @@ This is a reference list of continuous (real-parameter) benchmark functions, fou
 
 * Hansen, N. and Kern, S., 2004, September. [Evaluating the CMA evolution strategy on multimodal test functions](https://link.springer.com/chapter/10.1007%2F978-3-540-30217-9_29). In International Conference on Parallel Problem Solving from Nature (pp. 282-291). Springer, Berlin, Heidelberg.
 
+* Rudolph, G., 1990, October. [Global optimization by means of distributed evolution strategies](https://link.springer.com/chapter/10.1007/BFb0029754). In International Conference on Parallel Problem Solving from Nature (pp. 209-213). Springer, Berlin, Heidelberg. [**"If the population is far from the global minimum the perturbations are dominated by the quadratic term. The closer the strategy approaches the global minimum the stronger the effects of the perturbations."**]
+
 ## Bohachevsky
 
 * Hansen, N. and Kern, S., 2004, September. [Evaluating the CMA evolution strategy on multimodal test functions](https://link.springer.com/chapter/10.1007%2F978-3-540-30217-9_29). In International Conference on Parallel Problem Solving from Nature (pp. 282-291). Springer, Berlin, Heidelberg.
