@@ -8,6 +8,8 @@ This is a reference list of continuous (real-parameter) benchmark functions, fou
 
 * Beyer, H.G. and Sendhoff, B., 2017. [Simplify your covariance matrix adaptation evolution strategy](https://ieeexplore.ieee.org/document/7875115). IEEE Transactions on Evolutionary Computation, 21(5), pp.746-759.
 
+* Hansen, N., Müller, S.D. and Koumoutsakos, P., 2003. [Reducing the time complexity of the derandomized evolution strategy with covariance matrix adaptation (CMA-ES)](https://direct.mit.edu/evco/article-abstract/11/1/1/1139/Reducing-the-Time-Complexity-of-the-Derandomized). Evolutionary Computation, 11(1), pp.1-18.
+
 * Müller, S.D., Hansen, N. and Koumoutsakos, P., 2002, September. [Increasing the serial and the parallel performance of the CMA-evolution strategy with large populations](https://link.springer.com/chapter/10.1007/3-540-45712-7_41). In International Conference on Parallel Problem Solving from Nature (pp. 422-431). Springer, Berlin, Heidelberg.
 
 * Rudolph, G., 1990, October. [Global optimization by means of distributed evolution strategies](https://link.springer.com/chapter/10.1007/BFb0029754). In International Conference on Parallel Problem Solving from Nature (pp. 209-213). Springer, Berlin, Heidelberg.
