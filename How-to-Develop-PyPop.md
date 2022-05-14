@@ -12,7 +12,7 @@ The ```pypop``` library depends heavily on the following core Python library:
 
 ```fitness_function```: objective (cost) function.
 
-```x```: decision vector (parameters).
+```x```: decision vector, aka a set of decision/control/object variables (parameters).
 
 ```y```: objective function (fitness) value.
 
