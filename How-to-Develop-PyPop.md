@@ -1,4 +1,4 @@
-# An Open-Source Python Library for Black-Box Optimization (BBO)
+# An Open-Source Pure-Python Library for Black-Box Optimization (BBO)
 
 ## Library Dependency
 
@@ -10,7 +10,7 @@ The ```pypop``` library depends heavily on the following core Python library:
 
 ### Common Definitions
 
-```fitness_function```: objective/cost/fitness function.
+```fitness_function```: objective/cost/fitness function to be minimized.
 
 ```x```: decision vector, aka a set of decision/control/object variables (parameters).
 
