@@ -1,4 +1,4 @@
-# An Open-Source Pure-Python Library for Black-Box Optimization (BBO)
+# An Open-Source Pure-Python Library for Population-based Black-Box Optimization (BBO), Particularly Large-Scale BBO
 
 ## Library Dependency
 
