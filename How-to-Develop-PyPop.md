@@ -10,7 +10,7 @@ The ```pypop``` library depends heavily on the following core Python library:
 
 ### Common Definitions
 
-```fitness_function```: objective/cost/fitness function to be minimized (optimization problem / energy potential).
+```fitness_function```: objective/cost/fitness/loss/reward/energy function to be minimized (optimization problem / energy potential).
 
 ```x```: decision vector, aka a set of decision/control/object variables (parameters).
 
