@@ -56,6 +56,8 @@ This is a reference list of continuous (real-parameter) benchmark functions, fou
 
 * Akimoto, Y., Auger, A. and Hansen, N., 2014, July. [Comparison-based natural gradient optimization in high dimension](https://dl.acm.org/doi/abs/10.1145/2576768.2598258). In Proceedings of Annual Conference on Genetic and Evolutionary Computation (pp. 373-380). ACM.
 
+* Arnold, D.V. and Hansen, N., 2010, July. [Active covariance matrix adaptation for the (1+1)-CMA-ES](https://dl.acm.org/doi/abs/10.1145/1830483.1830556). In Proceedings of Annual Conference on Genetic and Evolutionary Computation (pp. 385-392). ACM. [**"The discus function is characterised by one of the eigenvalues of its Hessian matrix being significantly larger than all of the remaining ones. The optimal covariance matrix thus has one eigenvalue significantly smaller than the others."**]
+
 * Wierstra, D., Schaul, T., Peters, J. and Schmidhuber, J., 2008, June. [Natural evolution strategies](https://ieeexplore.ieee.org/document/4631255). In IEEE Congress on Evolutionary Computation (pp. 3381-3387). IEEE.
 
 ## CigarDiscus
