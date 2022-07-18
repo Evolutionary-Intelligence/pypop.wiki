@@ -2,7 +2,7 @@
 
 ## Library Dependency
 
-The ```pypop``` library depends heavily on the following core Python library: 
+The ```pypop7``` library depends heavily on the following core Python library: 
 
 * **[NumPy](https://numpy.org/)**: Harris, C.R., Millman, K.J., van der Walt, S.J., Gommers, R., Virtanen, P., Cournapeau, D., Wieser, E., Taylor, J., Berg, S., Smith, N.J., Kern, R., et al., 2020. [Array programming with NumPy](https://www.nature.com/articles/s41586-020-2649-2). Nature, 585(7825), pp.357-362.
 
@@ -10,7 +10,7 @@ The ```pypop``` library depends heavily on the following core Python library:
 
 ### Common Definitions
 
-```fitness_function```: objective/cost/fitness/loss/reward/energy function to be minimized (optimization problem / energy potential).
+```fitness_function```: objective/cost/fitness/loss/reward/energy/quality function to be minimized (optimization problem / energy potential).
 
 ```x```: decision vector (offspring) / candidate solution, aka a set of decision/control/object variables (parameters).
 
