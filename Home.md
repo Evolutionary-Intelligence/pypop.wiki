@@ -1,1 +1,1 @@
-Welcome to the pypop wiki!
+For documentations of `PyPop7`, refer to https://pypop.readthedocs.io
